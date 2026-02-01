@@ -1,0 +1,25 @@
+# Backend
+backend/target/
+backend/*.log
+backend/.project
+backend/.classpath
+backend/.settings/
+backend/bin/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.vscode/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.bak
+*.tmp
+
+# SQL
+*.sql
+!backend/src/main/resources/data.sql
